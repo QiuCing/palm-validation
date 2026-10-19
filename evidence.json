@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "compiled_date": "2026-10-19",
+  "authorship_notice": "整理稿由AI辅助，作者贡献尚需逐项确认",
+  "this_review": {
+    "kind": "local_read_only_summary_status_and_sha256_review",
+    "scientific_analysis_rerun": false,
+    "training_or_simulation_rerun": false,
+    "online_service_retested": false,
+    "checks_against_saved_hashes": 58,
+    "matching": 58,
+    "missing_or_mismatching": 0,
+    "scope": "选定来源、协议、代码、划分文件、PMF成功回执产物及LNQ工作簿；不包括全盘文件或全部CT图",
+    "meaning": "哈希一致确认选定版本未变，不证明数据真实、个人作者身份或科学验证完成"
+  },
+  "claim": {
+    "id": "palm",
+    "card": "README.md",
+    "source_id": "local:temperature/round3/results-v2",
+    "source_sha256": "b03b90ef31c17acd31fda91f985bfbb60585c923843e84858b6a92b92b42ac10",
+    "historical_analysis_date": "2026-10-09",
+    "contribution": "温度研究关联支线及AI辅助诊断，个人贡献待确认；PALM和Cabauw观测为第三方",
+    "status": "exploratory_error_analysis_original_acceptance_failed",
+    "metrics": {
+      "case_hours": 38,
+      "outputs": 228,
+      "paired_outputs": 227,
+      "actual_acceptance_threshold_seconds": 5,
+      "ten_meter_bias_c_rounded": 0.0055,
+      "ten_meter_bias_after_group_weight_plus_minus_5_percentage_points_c_rounded": [
+        -0.1765,
+        0.1876
+      ]
+    },
+    "limits": [
+      "单案例",
+      "6秒为反事实，不替代5秒验收",
+      "短波分组不等于已核实太阳昼夜",
+      "平均抵消不证明模拟无偏或辐射因果"
+    ],
+    "actual_5_second_acceptance_passed": false
+  }
+}
